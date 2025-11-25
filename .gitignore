@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 測試和臨時文件
+*.pdf
+test_*.py
+check_*.py
+*.log
+*.txt
+!requirements.txt
+!README.txt
+
+# 系統文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 環境變量
+.env
+.env.local
+
+# 臨時檢查文件
+check_*.txt
+test_*.txt
+
